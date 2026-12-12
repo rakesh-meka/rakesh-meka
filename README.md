@@ -16,11 +16,7 @@
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Rakesh Meka**, an aspiring AI Engineer with **2+ years of professional experience** across technology, analytics and AI-related work.
-
-I'm currently focused on upskilling in **Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Agentic AI and Backend Development**. I enjoy exploring new technologies and applying what I learn to build practical projects and solve real-world problems.
-
-My technical journey includes working with Python, SQL, LLM APIs, LangChain, vector databases, AI agents and backend frameworks. I'm also continuously expanding my knowledge of advanced AI concepts and tools through hands-on practice and project development.
+Hi, I'm **Rakesh Meka**, an aspiring AI Engineer with **3.6 years of professional experience**
 
 I believe in learning by doing rather than just learning theory. I'm a practical-minded person, a quick learner and someone who enjoys taking on new challenges. I make it a habit to learn something new every day and continuously improve my technical skills.
 
