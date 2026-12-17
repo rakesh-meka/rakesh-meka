@@ -16,9 +16,7 @@
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Rakesh Meka**, an aspiring AI Engineer with **3.6 years of professional experience**
-
-I believe in learning by doing rather than just learning theory. I'm a practical-minded person, a quick learner and someone who enjoys taking on new challenges. I make it a habit to learn something new every day and continuously improve my technical skills.
+Loading.....
 
 *Always curious. Always learning. Always building.* 🚀
 
